@@ -1,20 +1,20 @@
 # system-report
 
-Bash-скрипт, який коротко показує стан Linux-системи:
+A Bash script that gives a short overview of a Linux system:
 
-- дату й назву комп'ютера;
-- вільне місце на диску;
-- використання пам'яті;
-- 5 процесів, що споживають найбільше пам'яті;
-- TCP-порти, що слухають.
+- date and hostname;
+- free disk space;
+- memory usage;
+- the 5 processes using the most memory;
+- listening TCP ports.
 
-## Запуск
+## Usage
 
 ```bash
 ./report.sh
 ```
 
-Зберегти звіт у файл:
+Save the report to a file:
 
 ```bash
 ./report.sh > report.txt
